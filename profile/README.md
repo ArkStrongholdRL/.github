@@ -30,8 +30,7 @@
 | [商店识别模型](https://github.com/ArkStrongholdRL/ArkHarness-ShopRecognition) | 144 名干员、58 种物品及未知类别 | [下载 ONNX](https://modelscope.cn/models/HarcoChen/ArkHarness-ShopRecognition) |
 | [ArkHarness-static](https://github.com/ArkStrongholdRL/ArkHarness-static) | 图鉴数据与指挥官头像 | [浏览资源](https://github.com/ArkStrongholdRL/ArkHarness-static) |
 
-真人轨迹逐人审批，仅限非商业研究与训练。禁止转发原始或逐局数据，禁止重识别。
-
+真人轨迹需要审批。
 ---
 
 非官方同人项目 · 游戏素材归鹰角网络及相应权利人所有 · [网页模拟器原作](https://github.com/sganggs/Stronghold-Protocol) · [MaaFramework](https://github.com/MaaXYZ/MaaFramework) · [AlphaArk](https://github.com/Archettto/alpha-ark) · [Siracusa AI](https://github.com/JayziLi/siracusa-ai)
